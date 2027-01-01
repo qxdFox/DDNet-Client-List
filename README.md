@@ -83,3 +83,9 @@
 
 > [!IMPORTANT]
 > AllTheHaxx original code is distributed under a custom license (unlike most DDNet custom clients), check the repository for details
+
+### [ReNet](https://github.com/renet-client/renet) - Added by [shareui](https://github.com/shareui)
+
+DDRaceNetwork client written 1:1 on Rust programming language from scratch with some patches. Intended for client developers, not for general use.
+
+Patches: [renet-client/renet/docs/diff.md](https://github.com/renet-client/renet/blob/main/docs/diff.md)
