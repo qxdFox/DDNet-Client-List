@@ -89,3 +89,15 @@
 DDRaceNetwork client written 1:1 on Rust programming language from scratch with some patches. Intended for client developers, not for general use.
 
 Patches: [renet-client/renet/docs/diff.md](https://github.com/renet-client/renet/blob/main/docs/diff.md)
+
+### [ReNet Extented](https://github.com/renet-client/renet-extented) - Added by [shareui](https://github.com/shareui)
+
+Based on [ReNet](https://github.com/qxdfox/DDNet-Client-List#renet---added-by-shareui), A cross-platform client for general use. It combines many features from other clients, as well as many unique ones.
+
+- **Vulkan FX, Hammer & Freeze Visuals:** Shader-driven effects on Vulkan, including 6 animated hammer hit styles (Shockwave Nova, Magic Circle, Blackhole Implosion, and more), Freeze & Frost FX (procedural screen frost border, ice shatter on early unfreeze, and translucent ice cubes around frozen tees), styled Hook FX, custom Weapon Lasers, and Shatter/Divine Beam death and respawn animations.
+- **Enhanced Console & ReShell:** Upgraded local and remote console with syntax highlighting, vertical clickable completions, inline ghost autocomplete, persistent history, and wrong-layout command auto-fix, powered by built-in ReShell scripting for inline math/vector expressions, live game-state queries, and dynamic Bind Wheel labels.
+- **Map Editor Upgrades:** Built-in Map Linter (detects broken teleports, orphaned switches, hazard spawns, and asset issues with click-to-jump), Tele/Switch link arrows, a live Physics Ruler (`28x28` bounds, `380 px` hook reach, ceiling-aware jump apex), Test from Cursor (`Ctrl+F5`), geometry brushes with X/Y symmetry, Find/Replace & Shift, an interactive minimap, Command Palette (`Ctrl+P`), and rotating backups.
+- **Notification Center & Accidental Press Protection:** Animated toast notifications for finishes, deaths, friend activity, last-alive alerts, and external pushes while paused or spectating, paired with midair protection that blocks accidental `/pause`, `/spec`, and chat opens using granular wall-hook, solid-floor, freeze, and player-surface rules.
+- **Antilag & Input Suite:** Multi-mode Input Prediction (13 modes with combinable trajectory curves, adaptive jitter, and wall/freeze boundary filters), Anti-Latency Tools (auto prediction margin, pipelined 0.6 fast map downloads, and prediction fade-out in freeze), upgraded Anti-Ping smoothing, plus Sub-tick aiming, Snap Tap (A/D priority), and input debounce.
+
+All features: [renet-client/renet-extented/docs/features.md](https://github.com/renet-client/renet-extented/blob/main/docs/features.md)
